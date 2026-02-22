@@ -34,14 +34,19 @@ A solução utiliza a arquitetura **Ambiente - Agente - Programa de Agente** con
 
 Siga estes passos para rodar o projeto utilizando o ambiente virtual configurado:
 
-1. **Ative o ambiente virtual**:
+1. **Crie o ambiente virtual** (apenas na primeira vez):
+   ```bash
+   python3 -m venv .venv
+   ```
+
+2. **Ative o ambiente virtual**:
    No Linux/macOS:
    ```bash
    source .venv/bin/activate
    ```
    *Você verá que o prefixo `(.venv)` aparecerá no seu terminal.*
 
-2. **Instale as dependências**:
+3. **Instale as dependências**:
    Garanta que todas as bibliotecas necessárias estejam instaladas:
    ```bash
    pip install -r requirements.txt
